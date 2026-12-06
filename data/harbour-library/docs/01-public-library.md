@@ -1,0 +1,30 @@
+Source: https://en.wikipedia.org/wiki/Public%20library
+Title: Public library
+
+A public library is a library, most often a lending library, that is accessible by the general public and is usually funded from public sources, such as taxes. It is operated by librarians and library paraprofessionals, who are also civil servants.
+Public libraries are supported by taxes, are open to all who wish to access the library collection, and do not charge money for access to the library collection.
+Public libraries exist in many countries across the world and are often considered an essential part of having an educated and literate population. Public libraries are distinct from research libraries, school libraries, academic libraries in other states and other special libraries. Their mandate is to serve the general public's information needs rather than the needs of a particular school, institution, or research population. Public libraries also provide free services such as preschool story times to encourage early literacy among children. They also provide a quiet study and learning areas for students and professionals and foster the formation of book clubs to encourage the appreciation of literature by the young and adults. Public libraries typically allow users to borrow books and other materials outside the library premises temporarily, usually for a given period of time. In addition to their traditional role of circulating collections of books and media, public libraries serve as vital hubs that offer essential non-circulating reference resources and provide diverse community members with equitable access to modern computing technology and the internet.
+
+
+== Overview ==
+The culmination of centuries of advances in the printing press, moveable type, paper, ink, publishing, and distribution, combined with an ever-growing information-oriented middle class, increased commercial activity and consumption, new radical ideas, massive population growth and higher literacy rates forged the public library into the form that it is today.
+Public access to books is not new. Romans made scrolls in dry rooms available to patrons of the baths, and tried with some success to establish libraries within the empire. Public libraries existed in the Roman Empire by the 1st century BC.
+In the middle of the 19th century, the push for truly public libraries, paid for by taxes and run by the state gained force. Matthew Battles states that:
+
+It was in these years of class conflict and economic terror that the public library movement swept through Britain, as the nation's progressive elite recognized that the light of cultural and intellectual energy was lacking in the lives of commoners.
+
+Public libraries were often started with a donation, or were bequeathed to parishes, churches, schools or towns. These social and institutional libraries formed the base of many academic and public library collections of today.
+The establishment of circulating libraries in the 18th century by booksellers and publishers provided a means of gaining profit and creating social centers within the community. The circulating libraries not only provided a place to sell books, but also a place to lend books for a price. These circulating libraries provided a variety of materials including the increasingly popular novels. Although the circulating libraries filled an important role in society, members of the middle and upper classes often looked down upon these libraries that regularly sold material from their collections and provided materials that were less sophisticated.
+Circulating libraries also charged a subscription fee. However, these fees were set to entice their patrons, providing subscriptions on a yearly, quarterly or monthly basis, without expecting the subscribers to purchase a share in the circulating library. This helped patrons who could not afford to buy books, to be able to borrow books to read, and then return. This also created a more popular demand, as book fees were growing, and more books were being copied. Circulating libraries were very popular; the first one was located in 1725, in Edinburgh, Scotland, by Allan Ramsay.
+Circulating libraries were not exclusively lending institutions and often provided a place for other forms of commercial activity, which may or may not be related to print. This was necessary because the circulating libraries did not generate enough funds through subscription fees collected from its borrowers. As a commerce venture, it was important to consider the contributing factors such as other goods or services available to the subscribers.
+
+
+== History ==
+
+
+=== Early history ===
+
+The first libraries consisted of archives of the earliest form of writing – the clay tablets in cuneiform script discovered in temple rooms in Sumer, some dating back to 2600 BC. They appeared five thousand years ago in Southwest Asia's Fertile Crescent, an area that ran from Mesopotamia to the Nile in Africa. Known as the cradle of civilization, the Fertile Crescent was likewise the birthplace of writing, sometime before 3000 BC. These first libraries, which mainly consisted of the records of commercial transactions or inventories, mark the end of prehistory and the start of history.
+Things were very similar in the government and temple records on papyrus of Ancient Egypt. The earliest discovered private archives were kept at Ugarit; besides correspondence and inventories, texts of myths may have been standardized practice-texts for teaching new scribes.
+Persia at the time of the Achaemenid Empire (550–330 BC) was home to some outstanding libraries that served two main functions: keeping the records of administrative documents (e.g., transactions, governmental orders, and budget allocation within and between the Satrapies and the central ruling State) and collection of resources on different sets of principles e.g. medical science, astronomy, history, geometry and philosophy.
+A public library was established in Rome by the first century BC, in the Atrium Libertatis (see History of libraries § Classical pe

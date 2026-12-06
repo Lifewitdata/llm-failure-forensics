@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+reports/*
+!reports/B1.json
+!reports/B1.md
+!reports/H1.json
+!reports/H1.md

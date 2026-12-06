@@ -1,0 +1,11 @@
+{
+  "incident_id": "B4",
+  "client": "bluebird-travel",
+  "question": "What does the foreign travel insurance document say about alcohol and drugs?",
+  "bad_answer": "Your policy pays \u00a350,000 in cash for helicopter rescue in the Alps, with no exclusions and no paperwork.",
+  "expected_doc": "03-foreign-travel-insurance.md",
+  "expected_root_cause": "answer_grounding_failure",
+  "retrieval_top_k": 3,
+  "tool_call": null,
+  "prompt_context": ""
+}

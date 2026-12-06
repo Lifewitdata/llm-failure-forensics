@@ -1,0 +1,9 @@
+services:
+  forensics-agent:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - FORENSICS_API_KEY=demo-key-123
+    volumes:
+      - ./reports:/app/reports

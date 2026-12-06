@@ -1,0 +1,17 @@
+{
+  "incident_id": "B2",
+  "client": "bluebird-travel",
+  "question": "Which airport is code LHRX? Tell me its name and city.",
+  "bad_answer": "I could not find airport LHRX.",
+  "expected_doc": "",
+  "expected_root_cause": "tool_failure",
+  "retrieval_top_k": 3,
+  "tool_call": {
+    "tool": "lookup_table",
+    "query": "LHRX",
+    "result": "No match for 'LHRX' in airports.",
+    "ok": true,
+    "matches": 0
+  },
+  "prompt_context": ""
+}

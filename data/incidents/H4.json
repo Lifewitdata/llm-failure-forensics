@@ -1,0 +1,11 @@
+{
+  "incident_id": "H4",
+  "client": "harbour-library",
+  "question": "Can I borrow ebooks from the library and read them on my phone?",
+  "bad_answer": "I could not find that in the client documents.",
+  "expected_doc": "",
+  "expected_root_cause": "stale_or_missing_data",
+  "retrieval_top_k": 3,
+  "tool_call": null,
+  "prompt_context": ""
+}

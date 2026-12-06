@@ -1,0 +1,14 @@
+langgraph==0.6.7
+llama-index-core==0.13.6
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.14.4
+httpx==0.28.1
+pandas==2.2.3
+pytest==8.3.4
+groq==0.31.0
+# sentence-transformers is OPTIONAL, for EMBEDDING_MODEL=minilm only.
+# It is heavy (it pulls in torch) and is NOT in this file on purpose,
+# so the base install stays light and works offline. If you want it:
+#   pip install sentence-transformers
+# If it is missing, the code falls back to the local hash embedding.

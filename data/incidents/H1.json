@@ -1,0 +1,11 @@
+{
+  "incident_id": "H1",
+  "client": "harbour-library",
+  "question": "How can I borrow a book from another library?",
+  "bad_answer": "A lending library is a library from which books and other media are lent out.",
+  "expected_doc": "02-interlibrary-loan.md",
+  "expected_root_cause": "retrieval_miss",
+  "retrieval_top_k": 1,
+  "tool_call": null,
+  "prompt_context": ""
+}

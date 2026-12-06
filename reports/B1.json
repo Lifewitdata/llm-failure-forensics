@@ -1,0 +1,39 @@
+{
+  "incident_id": "B1",
+  "client": "bluebird-travel",
+  "question": "What compensation can I claim if my flight to the EU is cancelled?",
+  "bad_answer": "You need to carry your UK driving licence with you. You do not need an international driving permit to visit and drive in the EU, Switzerland, Iceland or Liechtenstein.",
+  "root_cause": "retrieval_miss",
+  "evidence": {
+    "retrieved_docs": [
+      "04-driving-in-the-eu.md"
+    ],
+    "top_score": 0.2754,
+    "expected_doc_retrieved": false,
+    "question_word_count": 7,
+    "question_content_words": 4,
+    "tool_ok": true,
+    "tool_matches": 0,
+    "faithfulness_before": 0.0,
+    "relevance_before": 0.0,
+    "notes": [
+      "The doc that best matches the question is 02-passenger-consumer-rights-eu.md, but the retrieved docs were ['04-driving-in-the-eu.md'], so retrieval missed the right doc."
+    ]
+  },
+  "proposed_fix": {
+    "fix_type": "widen_retrieval",
+    "description": "Widen retrieval from top-k 3 to top-k 5 and re-answer from the wider set.",
+    "change": "retrieve() with top_k=5, then answer() again"
+  },
+  "fix_applied": "Widened retrieval from top-k 3 to top-k 5 and re-answered.",
+  "scores_before": {
+    "faithfulness": 0.0,
+    "relevance": 0.0
+  },
+  "scores_after": {
+    "faithfulness": 0.9,
+    "relevance": 0.6
+  },
+  "status": "fixed",
+  "diagnosis_matched_expected": true
+}

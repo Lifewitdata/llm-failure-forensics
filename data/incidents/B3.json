@@ -1,0 +1,11 @@
+{
+  "incident_id": "B3",
+  "client": "bluebird-travel",
+  "question": "What do I need to take my pet dog to the EU?",
+  "bad_answer": "I could not find that in the client documents.",
+  "expected_doc": "",
+  "expected_root_cause": "stale_or_missing_data",
+  "retrieval_top_k": 3,
+  "tool_call": null,
+  "prompt_context": ""
+}

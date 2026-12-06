@@ -1,0 +1,11 @@
+{
+  "incident_id": "B1",
+  "client": "bluebird-travel",
+  "question": "What compensation can I claim if my flight to the EU is cancelled?",
+  "bad_answer": "You need to carry your UK driving licence with you. You do not need an international driving permit to visit and drive in the EU, Switzerland, Iceland or Liechtenstein.",
+  "expected_doc": "02-passenger-consumer-rights-eu.md",
+  "expected_root_cause": "retrieval_miss",
+  "retrieval_top_k": 1,
+  "tool_call": null,
+  "prompt_context": ""
+}

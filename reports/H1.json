@@ -1,0 +1,39 @@
+{
+  "incident_id": "H1",
+  "client": "harbour-library",
+  "question": "How can I borrow a book from another library?",
+  "bad_answer": "A lending library is a library from which books and other media are lent out.",
+  "root_cause": "answer_grounding_failure",
+  "evidence": {
+    "retrieved_docs": [
+      "04-lending-library.md"
+    ],
+    "top_score": 0.2905,
+    "expected_doc_retrieved": true,
+    "question_word_count": 7,
+    "question_content_words": 4,
+    "tool_ok": true,
+    "tool_matches": 0,
+    "faithfulness_before": 0.2,
+    "relevance_before": 0.1,
+    "notes": [
+      "Retrieval found the right docs, but the bad answer is only 0.2 faithful to them, so the answer was not grounded."
+    ]
+  },
+  "proposed_fix": {
+    "fix_type": "grounding_filter",
+    "description": "Drop the ungrounded answer and re-answer extractively, using only sentences from the retrieved chunks.",
+    "change": "Re-run rag_answer() and keep only sentences from the retrieved chunks"
+  },
+  "fix_applied": "Dropped the ungrounded answer and re-answered extractively from the retrieved chunks only.",
+  "scores_before": {
+    "faithfulness": 0.2,
+    "relevance": 0.1
+  },
+  "scores_after": {
+    "faithfulness": 0.9,
+    "relevance": 0.9
+  },
+  "status": "fixed",
+  "diagnosis_matched_expected": false
+}

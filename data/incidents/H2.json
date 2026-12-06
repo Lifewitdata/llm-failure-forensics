@@ -1,0 +1,17 @@
+{
+  "incident_id": "H2",
+  "client": "harbour-library",
+  "question": "Who wrote the book Hunger Ganes?",
+  "bad_answer": "No match for 'Hunger Ganes' in books.",
+  "expected_doc": "",
+  "expected_root_cause": "tool_failure",
+  "retrieval_top_k": 3,
+  "tool_call": {
+    "tool": "lookup_table",
+    "query": "Hunger Ganes",
+    "result": "No match for 'Hunger Ganes' in books.",
+    "ok": true,
+    "matches": 0
+  },
+  "prompt_context": ""
+}

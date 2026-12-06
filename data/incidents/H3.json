@@ -1,0 +1,11 @@
+{
+  "incident_id": "H3",
+  "client": "harbour-library",
+  "question": "What about it?",
+  "bad_answer": "I could not find that in the client documents.",
+  "expected_doc": "",
+  "expected_root_cause": "prompt_ambiguity",
+  "retrieval_top_k": 3,
+  "prompt_context": "What does the public library document say about borrowing a book?",
+  "tool_call": null
+}
